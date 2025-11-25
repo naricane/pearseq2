@@ -1,0 +1,32 @@
+.frame {
+    & h1 {
+        margin-bottom: 1rem;
+    }
+
+    & p {
+        width: 500px;
+        max-height: 700px;
+        overflow-y: scroll;
+        text-align: justify;
+        text-justify: inter-character;
+        margin: 5px 0;
+        padding: 5px;
+        border: 1px solid var(--primary);
+        font-size: 14px;
+    }
+}
+
+.protein {
+    background-color: var(--primary2);
+    padding: 0 5px;
+}
+
+.protein:hover {
+    background-color: var(--primary3);
+    cursor: pointer;
+}
+
+.first-aminoacid {
+    color: var(--accent);
+    font-weight: 600;
+}
